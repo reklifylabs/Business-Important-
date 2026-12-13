@@ -15,9 +15,6 @@
 5. [systeme.io](#chapter-5-systemeio)
 6. [Razorpay vs Superprofile: fee comparison](#chapter-6-razorpay-vs-superprofile)
 7. [How all the tools fit together](#chapter-7-how-everything-fits-together)
-8. [Domain, brand and funnel setup](#chapter-8-domain-brand-and-funnel-setup)
-9. [Checklist and questions for the accountant](#chapter-9-checklist)
-10. [Sources](#sources)
 
 ---
 
@@ -382,45 +379,3 @@ Fees on a **₹999 sale** (estimates, based on each company's published fees):
 | **Razorpay** | Not used now (kept for later) |
 
 ---
-
-# Chapter 8: Domain, brand and funnel setup
-
-## 8.1 Brand and domain
-
-| Item | Decision |
-|---|---|
-| Brand name | **RehanShelf** |
-| Domain | **rehanshelf.com** (bought on Hostinger) |
-| Why it works | It carries our name, "shelf" fits a growing library of products, and it is short and easy to say |
-| Our rating of the name | 8.4 out of 10 (our own editorial score) |
-| Weak spot | "Rehan" can be misspelled as Rehaan or Rayhan, so always write the full link |
-| Separate from | The AI agency website (a different business and domain) |
-| Product pages | Each product gets its own page, for example `rehanshelf.com/from-lost-to-launched` |
-
-Do this once: claim **@rehanshelf** on Instagram, Facebook and YouTube, turn on auto-renew for the domain, and use domain privacy if offered.
-
-## 8.2 Logo
-
-| Item | Decision |
-|---|---|
-| Final version | The **navy background** version of the RehanShelf logo |
-| Our score | 9.1 out of 10 (own editorial score) |
-| Tagline on the logo | "Read It. Become It. Live It." |
-| Use it on | systeme.io header, sales page, Superprofile store, WhatsApp group picture |
-| Next | A flat icon-only version (no glow) for the Instagram profile picture and the browser tab |
-
-## 8.3 Connecting the Hostinger domain to systeme.io
-
-| Step | What to do |
-|---|---|
-| 1 | In systeme.io: profile picture, then **Settings**, then **Custom Domains**, then **Add domain** |
-| 2 | Enter `www.rehanshelf.com` and save |
-| 3 | Two CNAME records appear. Copy them. **The values are unique to our domain**, so use the ones systeme.io shows, never examples from a guide. |
-| 4 | In Hostinger: Domains, **Manage**, then **DNS / Nameservers** |
-| 5 | Add the **CAA records** listed in systeme.io's Hostinger guide (Type CAA, Name `@`, Flag `0`, for amazon.com, amazontrust.com, awstrust.com and amazonaws.com, with issue and issuewild tags for each) |
-| 6 | Add the first **CNAME**: Name `www`, target from systeme.io (edit it if a `www` CNAME already exists) |
-| 7 | Add the second **CNAME** (certificate check): copy name and target exactly as systeme.io shows |
-| 8 | Make plain `rehanshelf.com` open the site too: add a CNAME with Name `@` and the same target as the first CNAME, or use Hostinger's forwarding to send it to `www.rehanshelf.com` |
-| 9 | Check the records on **dnschecker.org**. All should be green. |
-
-| Stat
