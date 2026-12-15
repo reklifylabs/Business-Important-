@@ -430,7 +430,44 @@ Fees on a **₹999 sale** (estimates, based on each company's published fees):
 | **Zapier** | Moves each new purchase into the Buyer Access sheet |
 | **Google Sheet + Apps Script** | Gives each paying buyer view-only access to the folder |
 | **Google Drive** | Holds the book and 5 bonuses, locked and view-only |
-| **Razorpay** | Not used now (kept for later) |
+
+## 7.1 Our team of "AI employees"
+
+Each tool does one job for us, day and night, so one person can run the business.
+
+| Employee | Job | Salary |
+|---|---|---|
+| **SuperProfile** | Cashier. Takes the payment, sends the invoice and the WhatsApp message, and keeps the buyer list. | ₹1,999 a month (Grow plan) |
+| **Zapier** | Messenger. The moment a payment is made, it writes the buyer into our sheet. | ₹6,956.86 a month (2,000 tasks) |
+| **Apps Script** | Gatekeeper. It checks that payment is completed, then adds the student's Gmail to the folder. It also opens a new batch after every 500 buyers. | Free |
+| **Google Drive** | Security guard and vault. It keeps the book and bonuses locked, so students can only view them. | Free |
+| **Buyer Access sheet** | Record keeper. It holds the email, phone, amount, status and batch of every buyer. | Free |
+| **systeme.io** | Shop front. It holds the sales page, thank-you page and legal pages on rehanshelf.com. | Free |
+| **Gmail (rehanshelf.official)** | Support desk. Students write here if they need help. | Free |
+
+**Total monthly salary: about ₹8,956.** The only fixed monthly costs are SuperProfile Grow and the Zapier paid plan.
+
+### How one sale moves through the team
+
+```mermaid
+flowchart LR
+    A["systeme.io<br/>Shop front"] --> B["SuperProfile<br/>Cashier"]
+    B --> C["Zapier<br/>Messenger"]
+    C --> D["Buyer sheet<br/>Record keeper"]
+    D --> E["Apps Script<br/>Gatekeeper"]
+    E --> F["Google Drive<br/>Locked vault"]
+    F --> G["Student<br/>Opens the folder"]
+    G -.-> H["Gmail support<br/>Help desk"]
+
+    classDef paid fill:#E1F5EE,stroke:#0F6E56,color:#085041;
+    classDef free fill:#EFEFEF,stroke:#5E5E5E,color:#2C2C2C;
+    class B,C paid;
+    class A,D,E,F,G,H free;
+```
+
+Teal boxes are paid every month. Grey boxes are free. The dashed arrow means a student can email support for help.
+
+If Zapier's plan ends, students who already have access **keep it for life**. Only new buyers would not be added automatically, so renew Zapier on time.
 
 ---
 
