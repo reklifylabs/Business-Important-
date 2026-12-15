@@ -1,7 +1,7 @@
 # RehanShelf: Business Setup Guide (in simple words)
 
-> Everything we worked out about **GST, income tax, Razorpay, Superprofile, systeme.io, our domain and our funnels**, in plain language.
-> Last updated: 13 December 2026.
+> Everything we worked out about **GST, income tax, Razorpay, Superprofile, Zapier, Google Drive delivery, systeme.io, our domain and our funnels**, in plain language.
+> Last updated: 15 December 2026.
 > **Important:** I am not a chartered accountant or a lawyer. Tax rules and tool prices change. Treat this as a simple guide, and confirm the important points with a chartered accountant (CA) and on each company's own website.
 
 ---
@@ -15,6 +15,8 @@
 5. [systeme.io](#chapter-5-systemeio)
 6. [Razorpay vs Superprofile: fee comparison](#chapter-6-razorpay-vs-superprofile)
 7. [How all the tools fit together](#chapter-7-how-everything-fits-together)
+8. [Zapier and our delivery system](#chapter-8-zapier-and-our-delivery-system)
+9. [Monthly costs and our plan](#chapter-9-monthly-costs-and-our-plan)
 
 ---
 
@@ -230,6 +232,8 @@ With Razorpay alone, a student pays and the money arrives, but nothing sends the
 
 **Simple picture:** Razorpay is the cash counter. Superprofile is the cash counter **plus** the person who packs the bag and hands it over.
 
+> **Update (December 2026):** we now take payment on Superprofile, but we hand over the files ourselves through a locked Google Drive folder (see Chapter 8). This keeps the PDFs view-only.
+
 ---
 
 # Chapter 4: Superprofile
@@ -238,12 +242,13 @@ Superprofile is a **ready-made store for creators**. It lets us sell without bui
 
 | Question | Answer |
 |---|---|
-| Core purpose | Run the whole selling process: store page, checkout, payment, file delivery and the buyer list |
+| Core purpose | Run the selling process: store page, checkout, payment and the buyer list. **We deliver the files ourselves through Google Drive** (Chapter 8). |
 | Built for | Creators selling e-books, courses, coaching and bookings |
 | Needs its own payment gateway in India? | **No.** Only KYC. |
-| Our plan | Creator plan: **₹99 for the first month, then ₹499 per month** |
+| Our plan now | **Basic** plan (earlier called Creator): ₹99 for the first month, then **₹499 per month**. It renews on **13 January 2027**. |
+| Plan we need from 13 January | **Grow, ₹1,999 per month** (see 4.5 and 4.6) |
 | Platform fee (India) | **5% per sale** (from Superprofile's About page) |
-| GST on that fee | Probably 18% (third-party source, confirm with a test purchase) |
+| GST on that fee | 18%. Our real ₹999 sale confirmed it: about ₹58.90 was taken in total. |
 | Payout | To the bank account given in KYC, next day (T+1) |
 | If we drop to the free plan | All products go to "unpublished", so students could not buy |
 
@@ -264,6 +269,8 @@ Superprofile is a **ready-made store for creators**. It lets us sell without bui
 | **₹999** | **₹50** | **₹9** | **₹59** | **₹940** |
 | ₹1,999 | ₹100 | ₹18 | ₹118 | ₹1,881 |
 
+**Real sale (live test, December 2026):** the buyer paid ₹999, Superprofile took about ₹58.90, and we earned **₹940.06**.
+
 The fee is a **percentage**, so it grows or shrinks with the price. The ₹499 monthly plan is a separate cost. We have not confirmed whether Superprofile adds a minimum fee on very cheap products.
 
 ## 4.3 Customer information
@@ -282,6 +289,48 @@ The fee is a **percentage**, so it grows or shrinks with the price. The ₹499 m
 | What is the exact fee per sale in India, including GST? |
 | Can I export all my customers to a file? |
 | Can buyers be sent to my own thank-you page after payment? |
+
+## 4.5 Superprofile plans (read from our own dashboard, December 2026)
+
+| | **Free** | **Basic (our plan now)** | **Grow** |
+|---|---|---|---|
+| Price per month | ₹0 | ₹499 | ₹1,999 |
+| Price if paid yearly | - | ₹4,999 (instead of ₹5,988) | ₹19,990 (instead of ₹23,988) |
+| Sell your products | Drafts only | Yes | Yes |
+| SuperProfile branding | Shown | Removed | Removed |
+| **Zapier, Kit, Mailchimp, Gmail** | No | **No** | **Yes** |
+| AI credits per month | - | 500 | 2,500 |
+| Instagram + Facebook accounts | 1 + 1 | 1 + 1 | 3 + 3 |
+| Fee on each sale | No selling | 5% | 5% |
+
+Cancel anytime from Settings, then Billing. The plan stays until the end of the paid period, then it becomes Free (and products go to "unpublished").
+
+## 4.6 The Zapier lock on 13 January 2027
+
+Our dashboard says: *"Your plan changes on 13 Jan: your Zapier connection pause then. Your price stays ₹499 a month. The Grow plan keeps them."*
+
+| Question | Answer |
+|---|---|
+| What stops on 13 January? | The Zapier connection on the Basic plan. |
+| Why does it matter? | Our delivery system needs Zapier. Without it, new buyers would **not get access automatically**. |
+| What do we do? | Upgrade to **Grow (₹1,999 per month)** just before the first seminar that falls after 13 January. |
+| After upgrading | Check the Zap is **On**, then run one test purchase. |
+| Backup | Copy buyer emails by hand into the Buyer Access sheet (Chapter 8). |
+
+## 4.7 Invoice address
+
+| Question | Answer |
+|---|---|
+| Can we edit the seller address on the buyer invoice? | **No.** Only the Superprofile team can change it. |
+| Can it show only the state and country? | **No.** Invoices must show at least the city, state and PIN code. |
+| Options Superprofile gave | (1) a registered business address with proof, or (2) a shortened home address (house number and street removed). |
+| What we chose | Option 2, the shortened address. Requested by email on the support ticket. |
+| Does it change old invoices? | No. Only invoices issued after the change. |
+| Next step | Check the next real invoice to confirm the street is gone. Ask the CA about a business address later. |
+
+## 4.8 Display name
+
+The name buyers see in the Superprofile WhatsApp message and on the page link was changed to **RehanShelf** from the dashboard.
 
 ---
 
@@ -347,15 +396,15 @@ Fees on a **₹999 sale** (estimates, based on each company's published fees):
 | **We receive** | **about ₹975** | **about ₹940** |
 | Monthly plan | ₹0 | ₹499 per month after the first month |
 | Money reaches the bank | Usually 2 working days | Next day |
-| Delivers the book and bonuses | No, we set it up ourselves | Yes, automatically |
+| Delivers the book and bonuses | No, we set it up ourselves | We deliver through Google Drive and Zapier (Chapter 8) |
 
 | Tool | One-line purpose |
 |---|---|
 | Razorpay | Only collects the money |
-| Superprofile | Does everything from "Buy" to "file in the student's hands" |
+| Superprofile | Checkout, payment, buyer list and the payment trigger for our delivery |
 | systeme.io | Builds and hosts the pages that make people want to buy |
 
-**Why Superprofile costs more:** we pay extra to skip building the checkout and delivery ourselves.
+**Why Superprofile costs more:** we pay extra to skip building the checkout ourselves. From 13 January we also need the Grow plan (₹1,999 per month) to keep Zapier connected.
 
 **Our plan:** launch with Superprofile. Look at the real profit after the first sales. If sales grow into the hundreds (the gap is about ₹35 per sale, roughly ₹17,700 on 500 sales), look again at setting up Razorpay with a delivery system.
 
@@ -368,14 +417,94 @@ Fees on a **₹999 sale** (estimates, based on each company's published fees):
 | 1 | A student sees the sales page on rehanshelf.com | systeme.io |
 | 2 | They click **Buy** | systeme.io, then Superprofile |
 | 3 | They pay on the checkout | Superprofile |
-| 4 | They receive the book and the five bonuses | Superprofile |
-| 5 | They land on the thank-you page, if Superprofile can redirect there after payment | systeme.io |
-| 6 | Money arrives in our bank the next day | Superprofile |
+| 4 | Superprofile sends the new purchase to Zapier | Superprofile + Zapier |
+| 5 | Zapier writes one row in the Buyer Access sheet | Zapier + Google Sheets |
+| 6 | A small script adds the buyer's Gmail as **Viewer** on the locked Drive folder (about 15 to 60 seconds) | Google Apps Script |
+| 7 | They land on the thank-you page and open the folder in Google Drive, under **Shared with me** | systeme.io + Google Drive |
+| 8 | Money arrives in our bank the next day | Superprofile |
 
 | Tool | What it handles |
 |---|---|
 | **systeme.io** (rehanshelf.com) | Sales page, thank-you page, Terms, Privacy Policy, Disclaimer, Contact Us |
-| **Superprofile** | Checkout, payment, delivery of files, buyer details |
+| **Superprofile** | Checkout, payment, buyer details, payment trigger |
+| **Zapier** | Moves each new purchase into the Buyer Access sheet |
+| **Google Sheet + Apps Script** | Gives each paying buyer view-only access to the folder |
+| **Google Drive** | Holds the book and 5 bonuses, locked and view-only |
 | **Razorpay** | Not used now (kept for later) |
+
+---
+
+# Chapter 8: Zapier and our delivery system
+
+## 8.1 What Zapier does for us
+
+Zapier is the **messenger**. When Superprofile has a new paid purchase, Zapier copies the buyer's email, phone, amount and status into our Buyer Access sheet. It does nothing else. Zapier counts **tasks**, and our Zap uses about **1 task for each sale**.
+
+## 8.2 The delivery system (built and tested)
+
+| Part | What it does |
+|---|---|
+| Buyer Access sheet | One row per buyer (time, payment ID, email, phone, amount, product, status, access, batch). Keep it **private**. |
+| Apps Script (runs every 1 minute) | Reads new rows and adds the buyer's email as **Viewer** on the folder |
+| Payment check | If the Status says anything other than "payment completed", the buyer is **skipped** (no access). An empty status still gets access. |
+| Batches | A new folder copy is used after every 500 buyers, so no folder gets too full |
+| Locks | Viewers cannot share, download, print or copy the PDFs. The 2 trackers are Google Sheets: view-only, but students can make their own copy. |
+| Folder contents | Start Here guide, main e-book, 3 bonus PDFs, 2 bonus Google Sheets (7 files) |
+
+**Live test (December 2026):** a real ₹999 purchase gave the buyer access in about 15 to 55 seconds. All 7 files were view-only. We promise buyers "1 to 2 minutes".
+
+**Honest limits:** we cannot stop a student from photographing the screen, sharing their password, or sharing their own copy of a tracker. If the official Gmail were hacked, buyers would lose access, so keep 2-Step Verification on.
+
+## 8.3 Zapier plans (prices in ₹, from our checkout screen, December 2026)
+
+| Tasks per month | Monthly price | Yearly price, per month (our calculation) |
+|---|---|---|
+| 100 (Free) | ₹0 | ₹0 |
+| **750** | **₹2,838.59** | about ₹1,892 |
+| 1,500 | ₹5,537.09 | about ₹3,691 |
+| 2,000 | ₹6,956.86 | about ₹4,638 |
+| 5,000 | ₹12,635.92 | about ₹8,424 |
+| 10,000 | ₹18,314.99 | about ₹12,210 |
+| 20,000 | ₹26,833.59 | about ₹17,889 |
+
+Yearly billing saves about 33%. We do not know if these prices include GST, so check at checkout.
+
+| Question | Answer |
+|---|---|
+| Free plan | Only **100 tasks a month**. After that the Zap pauses and new buyers get no automatic access. |
+| What we need before the seminar | Zapier **Professional, 750 tasks** (monthly first, so we can cancel anytime) |
+| More than 750 sales in a month | Move up one tier |
+| Other tool we looked at | n8n Cloud: Starter about €20 to €24 a month (2,500 executions). We are **not** switching, because Superprofile's Grow plan lists Zapier and our setup is already tested. |
+
+---
+
+# Chapter 9: Monthly costs and our plan
+
+| Cost | Per month |
+|---|---|
+| Superprofile Grow (monthly) | ₹1,999 |
+| Zapier Professional, 750 tasks (monthly) | ₹2,838.59 |
+| **Total tools (monthly billing)** | **about ₹4,838** |
+| Both paid yearly | about ₹3,558 |
+| systeme.io (free plan) | ₹0 |
+| Domain (rehanshelf.com) | yearly, set by Hostinger |
+
+We earn about **₹940 per ₹999 sale**, so about **5 sales a month** cover the tools.
+
+## Checklist before the first seminar
+
+| Step | Done? |
+|---|---|
+| Know the seminar date (must be after 13 January 2027 for the Grow upgrade) | |
+| Upgrade Superprofile to **Grow** just before that seminar | |
+| Upgrade Zapier to **Professional, 750 tasks** | |
+| Check the Zap is **On**, then run one test purchase | |
+| Keep the manual backup: paste buyer emails into the Email column | |
+| Confirm the invoice shows the shortened address | |
+| Thank-you page, Terms, Privacy Policy, Disclaimer and Contact Us are published | |
+
+## Monthly habit
+
+On one fixed day each month, write down four numbers: **sales, money earned, tool costs, what is left.** Check each tool's prices again before every upgrade, because plans and prices change.
 
 ---
